@@ -1,3 +1,5 @@
+import 'dart:io';
+
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import '../models/barang.dart';
@@ -112,11 +114,18 @@ class _BarangCard extends StatelessWidget {
       margin: const EdgeInsets.symmetric(vertical: 5),
       child: ListTile(
         contentPadding: const EdgeInsets.symmetric(horizontal: 14, vertical: 8),
-        leading: CircleAvatar(
-          radius: 24,
-          backgroundColor: warna.shade100,
-          child: Icon(ikonKategori(barang.kategori), color: warna.shade800),
-        ),
+        leading: barang.foto != null
+            ? CircleAvatar(
+                radius: 24,
+                backgroundImage: FileImage(File(barang.foto!)),
+                onBackgroundImageError: (error, stack) {},
+              )
+            : CircleAvatar(
+                radius: 24,
+                backgroundColor: warna.shade100,
+                child: Icon(ikonKategori(barang.kategori),
+                    color: warna.shade800),
+              ),
         title: Text(
           barang.nama,
           style: const TextStyle(fontWeight: FontWeight.bold),

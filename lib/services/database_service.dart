@@ -13,7 +13,7 @@ class DatabaseService {
     final path = join(await getDatabasesPath(), 'mapala_inventaris.db');
     _db = await openDatabase(
       path,
-      version: 1,
+      version: 2,
       onCreate: (db, version) async {
         await db.execute('''
           CREATE TABLE barang(
@@ -23,7 +23,8 @@ class DatabaseService {
             jumlah INTEGER NOT NULL,
             tersedia INTEGER NOT NULL,
             kondisi TEXT NOT NULL,
-            catatan TEXT
+            catatan TEXT,
+            foto TEXT
           )''');
         await db.execute('''
           CREATE TABLE peminjaman(
@@ -37,6 +38,11 @@ class DatabaseService {
             tgl_kembali TEXT,
             status TEXT NOT NULL
           )''');
+      },
+      onUpgrade: (db, oldVersion, newVersion) async {
+        if (oldVersion < 2) {
+          await db.execute('ALTER TABLE barang ADD COLUMN foto TEXT');
+        }
       },
     );
     return _db!;

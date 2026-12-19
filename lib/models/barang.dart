@@ -16,6 +16,7 @@ class Barang {
   final int tersedia; // stok yang ada di sekretariat
   final String kondisi;
   final String catatan;
+  final String? foto; // path foto di penyimpanan aplikasi
 
   const Barang({
     this.id,
@@ -25,6 +26,7 @@ class Barang {
     required this.tersedia,
     required this.kondisi,
     this.catatan = '',
+    this.foto,
   });
 
   factory Barang.fromMap(Map<String, dynamic> m) => Barang(
@@ -35,6 +37,7 @@ class Barang {
         tersedia: m['tersedia'] as int,
         kondisi: m['kondisi'] as String,
         catatan: (m['catatan'] as String?) ?? '',
+        foto: m['foto'] as String?,
       );
 
   Map<String, dynamic> toMap() => {
@@ -45,5 +48,6 @@ class Barang {
         'tersedia': tersedia,
         'kondisi': kondisi,
         'catatan': catatan,
+        'foto': foto,
       };
 }

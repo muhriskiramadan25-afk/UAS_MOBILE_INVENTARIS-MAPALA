@@ -3,6 +3,7 @@ import 'package:flutter/services.dart';
 import 'package:provider/provider.dart';
 import '../providers/barang_provider.dart';
 import '../providers/peminjaman_provider.dart';
+import '../widgets/ringkasan_chart.dart';
 import 'barang_list_screen.dart';
 import 'peminjaman_list_screen.dart';
 
@@ -83,6 +84,8 @@ class HomeScreen extends StatelessWidget {
                           Icons.outbox, Colors.orange),
                     ],
                   ),
+                  const SizedBox(height: 16),
+                  RingkasanKategori(items: barang.items),
                   const SizedBox(height: 20),
                   const Text(
                     'Menu',

@@ -1,3 +1,5 @@
+import 'dart:io';
+
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import '../models/barang.dart';
@@ -75,12 +77,25 @@ class BarangDetailScreen extends StatelessWidget {
             child: Padding(
               padding: const EdgeInsets.all(20),
               child: Column(children: [
-                CircleAvatar(
-                  radius: 40,
-                  backgroundColor: warna.shade100,
-                  child: Icon(ikonKategori(barang.kategori),
-                      size: 40, color: warna.shade800),
-                ),
+                if (barang.foto != null)
+                  ClipRRect(
+                    borderRadius: BorderRadius.circular(14),
+                    child: Image.file(
+                      File(barang.foto!),
+                      height: 200,
+                      width: double.infinity,
+                      fit: BoxFit.cover,
+                      errorBuilder: (context, error, stack) =>
+                          const Icon(Icons.broken_image, size: 60),
+                    ),
+                  )
+                else
+                  CircleAvatar(
+                    radius: 40,
+                    backgroundColor: warna.shade100,
+                    child: Icon(ikonKategori(barang.kategori),
+                        size: 40, color: warna.shade800),
+                  ),
                 const SizedBox(height: 12),
                 Text(
                   barang.nama,
