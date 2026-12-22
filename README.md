@@ -1,71 +1,199 @@
-# INVENTARIS MAPALA
+@'
 
-Sistem Inventarisasi dan Peminjaman Barang UKM Mapala Sutha.
+\# INVENTARIS MAPALA SUTHA
 
-## Identitas
-- Nama: [ISI NAMA LENGKAP]
-- NIM: [ISI NIM]
-- Kelas: SI 5
-- Mata kuliah: Pemrograman Mobile (SIF65005)
-- Dosen pengampu: Ahmad Nasukha, S.Hum., M.S.I
-- Akun GitHub: muhriskiramadan25-afk
 
-## Masalah yang diselesaikan
-Pencatatan perlengkapan dan peminjaman barang UKM Mapala Sutha masih manual,
-sehingga stok tidak jelas dan barang yang dipinjam sering lupa dikembalikan.
-Aplikasi ini mencatat inventaris, peminjaman, dan pengembalian secara terstruktur.
 
-## Fitur
-- CRUD data barang: tambah, lihat, ubah, hapus (dengan dialog konfirmasi hapus)
-- Form input dengan validasi
-- Pencarian barang dan filter kategori
-- Pencatatan peminjaman dengan pengurangan stok otomatis
-- Pengembalian barang, stok kembali bertambah
-- Riwayat peminjaman dengan filter status
-- Penanganan keadaan loading, data kosong, dan error
-- Data tersimpan permanen di SQLite
+Aplikasi mobile untuk membantu pengelolaan inventaris, peminjaman, dan pengembalian perlengkapan UKM Mapala Sutha.
 
-## Screenshot
-| Beranda | Daftar Barang | Form Validasi |
+
+
+\## Identitas Mahasiswa
+
+
+
+\- \*\*Nama:\*\* MUHAMMAD RISKI RAMADAN
+
+\- \*\*NIM:\*\* 701240092
+
+\- \*\*Kelas:\*\* SI 5
+
+\- \*\*Mata Kuliah:\*\* Pemrograman Mobile (SIF65005)
+
+\- \*\*Dosen Pengampu:\*\* Ahmad Nasukha, S.Hum., M.S.I
+
+\- \*\*GitHub:\*\* muhriskiramadan25-afk
+
+
+
+\## Latar Belakang
+
+
+
+Pengelolaan inventaris organisasi membutuhkan pencatatan yang terstruktur agar informasi jumlah barang, kondisi, ketersediaan, serta riwayat peminjaman dapat diketahui dengan mudah.
+
+
+
+Aplikasi Inventaris MAPALA SUTHA dikembangkan untuk membantu pengurus mengelola data barang dan transaksi peminjaman. Aplikasi menyediakan akses berdasarkan peran pengguna, yaitu Admin dan Anggota.
+
+
+
+\## Fitur Aplikasi
+
+
+
+\### Admin
+
+\- Login menggunakan Firebase Authentication.
+
+\- Menambah, melihat, mengubah, dan menghapus data barang.
+
+\- Mengunggah foto barang melalui kamera atau galeri.
+
+\- Melihat detail dan ketersediaan inventaris.
+
+\- Mengelola transaksi peminjaman dan pengembalian.
+
+\- Melihat riwayat peminjaman.
+
+
+
+\### Anggota
+
+\- Login menggunakan akun anggota.
+
+\- Melihat daftar dan detail inventaris.
+
+\- Melihat ketersediaan stok barang.
+
+\- Mengajukan peminjaman barang.
+
+\- Melihat informasi dan riwayat peminjaman.
+
+
+
+\### Fitur Pendukung
+
+\- Validasi formulir.
+
+\- Pencarian barang berdasarkan nama.
+
+\- Filter berdasarkan kategori.
+
+\- Pengurangan stok saat peminjaman.
+
+\- Penambahan stok saat pengembalian.
+
+\- Penanganan kondisi loading, data kosong, dan error.
+
+\- Penyimpanan data inventaris menggunakan SQLite.
+
+
+
+\## Screenshot Aplikasi
+
+
+
+\### Login dan Dashboard
+
+
+
+| Login | Dashboard Admin | Dashboard Anggota |
+
 |---|---|---|
-| ![Beranda](screenshots/01-beranda.png) | ![Daftar Barang](screenshots/02-daftar-barang.png) | ![Form](screenshots/03-form-validasi.png) |
 
-| Detail Barang | Peminjaman |
+| !\[Login](screenshots/01-login.png) | !\[Dashboard Admin](screenshots/02-dashboard-admin.png) | !\[Dashboard Anggota](screenshots/03-dashboard-anggota.png) |
+
+
+
+\### Data Inventaris
+
+
+
+| Data Barang Admin | Data Barang Anggota |
+
 |---|---|
-| ![Detail](screenshots/04-detail-barang.png) | ![Peminjaman](screenshots/05-peminjaman.png) |
 
-## Teknologi dan paket
-- Flutter 3.x dan Dart 3.x (null safety, Material 3)
-- Provider: state management
-- sqflite dan path: penyimpanan data SQLite
-- flutter_launcher_icons: pembuat ikon aplikasi (dev dependency)
-- Backend: SQLite lokal
-- Ikon aplikasi: dibuat sendiri; ikon antarmuka dari Material Icons bawaan Flutter
+| !\[Data Barang Admin](screenshots/04-data-barang-admin.png) | !\[Data Barang Anggota](screenshots/05-data-barang-anggota.png) |
 
-## Struktur folder
-```
-lib/
-  models/      barang.dart, peminjaman.dart
-  services/    database_service.dart
-  providers/   barang_provider.dart, peminjaman_provider.dart
-  screens/     home, daftar barang, form barang, detail barang,
-               form peminjaman, daftar peminjaman
-  widgets/     state_views.dart, label_chip.dart, form_style.dart
-  theme/       app_theme.dart
-  utils/       format.dart, kategori_style.dart
-test/          unit test dan widget test
-```
 
-## Cara menjalankan
-1. Pasang Flutter SDK dan Android Studio
-2. `git clone https://github.com/muhriskiramadan25-afk/[NAMA-REPOSITORI].git`
-3. `cd [NAMA-REPOSITORI]`
-4. `flutter pub get`
-5. Nyalakan emulator atau colok HP Android, lalu `flutter run`
-6. Pengujian: `flutter analyze` dan `flutter test`
 
-Catatan: aplikasi memakai SQLite (sqflite) sehingga dijalankan di Android, bukan di Chrome.
+| Form Tambah Barang | Detail Barang |
 
-## Unduh APK dan video
-- APK release: [TEMPEL TAUTAN GITHUB RELEASES]
-- Video penjelasan: [TEMPEL TAUTAN YOUTUBE/DRIVE]
+|---|---|
+
+| !\[Form Tambah Barang](screenshots/06-form-tambah-barang.png) | !\[Detail Barang](screenshots/07-detail-barang.png) |
+
+
+
+\### Peminjaman
+
+
+
+| Form Peminjaman | Riwayat Peminjaman |
+
+|---|---|
+
+| !\[Form Peminjaman](screenshots/08-form-peminjaman.png) | !\[Riwayat Peminjaman](screenshots/09-riwayat-peminjaman.png) |
+
+
+
+\## Teknologi yang Digunakan
+
+
+
+| Teknologi | Kegunaan |
+
+|---|---|
+
+| Flutter | Framework pengembangan aplikasi |
+
+| Dart | Bahasa pemrograman |
+
+| Provider | State management |
+
+| SQLite (sqflite) | Penyimpanan lokal data inventaris |
+
+| Firebase Authentication | Autentikasi pengguna |
+
+| Cloud Firestore | Informasi pengguna dan peran |
+
+| image\_picker | Mengambil foto dari kamera atau galeri |
+
+
+
+\## Struktur Folder
+
+
+
+UAS\_MOBILE\_INVENTARIS-GITHUB/
+
+├── android/
+
+├── assets/
+
+├── lib/
+
+│   ├── models/
+
+│   ├── providers/
+
+│   ├── screens/
+
+│   ├── services/
+
+│   ├── utils/
+
+│   └── widgets/
+
+├── screenshots/
+
+├── test/
+
+├── pubspec.yaml
+
+├── pubspec.lock
+
+├── README.md
+
+└── .gitignore

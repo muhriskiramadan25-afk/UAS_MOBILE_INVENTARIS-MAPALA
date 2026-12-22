@@ -28,6 +28,15 @@ class _BarangListScreenState extends State<BarangListScreen> {
   String? _kategori;
 
   @override
+  void initState() {
+    super.initState();
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (!mounted) return;
+      context.read<BarangProvider>().load();
+    });
+  }
+
+  @override
   Widget build(BuildContext context) {
     final p = context.watch<BarangProvider>();
 

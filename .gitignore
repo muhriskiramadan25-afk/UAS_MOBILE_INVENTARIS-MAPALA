@@ -12,3 +12,6 @@ android/key.properties
 *.keystore
 /google-services.json
 .DS_Store
+
+# APK release
+*.apk
