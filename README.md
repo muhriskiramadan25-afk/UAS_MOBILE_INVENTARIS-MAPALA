@@ -1,199 +1,186 @@
-@'
+﻿# INVENTARIS MAPALA SUTHA
 
-\# INVENTARIS MAPALA SUTHA
+<p align="center">
+  <strong>Aplikasi Manajemen Inventaris dan Peminjaman Perlengkapan Mapala Sutha</strong>
+</p>
 
+<p align="center">
+  Aplikasi Android berbasis Flutter untuk membantu pengelolaan barang, peminjaman, dan pengembalian perlengkapan organisasi secara lebih terstruktur.
+</p>
 
+---
 
-Aplikasi mobile untuk membantu pengelolaan inventaris, peminjaman, dan pengembalian perlengkapan UKM Mapala Sutha.
+## IDENTITAS PENGEMBANG
 
+- **Nama:** MUHAMMAD RISKI RAMADAN
+- **NIM:** 701240092
+- **Kelas:** SI 5
+- **Mata Kuliah:** Pemrograman Mobile (SIF65005)
+- **Dosen Pengampu:** Ahmad Nasukha, S.Hum., M.S.I.
 
+---
 
-\## Identitas Mahasiswa
+## TENTANG APLIKASI
 
+Inventaris MAPALA SUTHA merupakan aplikasi berbasis Android yang dikembangkan untuk membantu proses pendataan dan pengelolaan perlengkapan organisasi Mapala Sutha.
 
+Aplikasi ini menyediakan fasilitas bagi admin dan anggota untuk mengakses informasi barang, mengelola data inventaris, serta melakukan proses peminjaman dan pengembalian perlengkapan.
 
-\- \*\*Nama:\*\* MUHAMMAD RISKI RAMADAN
+Pengembangan aplikasi ini bertujuan untuk membuat pengelolaan inventaris menjadi lebih praktis, terorganisasi, dan mudah diakses.
 
-\- \*\*NIM:\*\* 701240092
+## FITUR APLIKASI
 
-\- \*\*Kelas:\*\* SI 5
+### Admin
+- Login administrator.
+- Melihat dashboard.
+- Melihat dan mengelola data barang.
+- Menambahkan data barang.
+- Melihat detail barang.
+- Memantau peminjaman dan riwayat transaksi.
 
-\- \*\*Mata Kuliah:\*\* Pemrograman Mobile (SIF65005)
+### Anggota
+- Login anggota.
+- Melihat daftar inventaris.
+- Melihat detail dan ketersediaan barang.
+- Mengajukan peminjaman barang.
+- Melihat riwayat peminjaman.
 
-\- \*\*Dosen Pengampu:\*\* Ahmad Nasukha, S.Hum., M.S.I
+### Fitur Pendukung
+- Validasi formulir.
+- Pencarian dan penyaringan kategori barang.
+- Penyimpanan dan pengelolaan data.
+- Pemilihan gambar melalui kamera atau galeri.
 
-\- \*\*GitHub:\*\* muhriskiramadan25-afk
+---
 
+## TAMPILAN APLIKASI
 
+Berikut dokumentasi hasil implementasi aplikasi Inventaris MAPALA SUTHA.
 
-\## Latar Belakang
+### 1. Halaman Login
 
+![Halaman Login](screenshots/01-login.png)
 
+### 2. Dashboard Admin
 
-Pengelolaan inventaris organisasi membutuhkan pencatatan yang terstruktur agar informasi jumlah barang, kondisi, ketersediaan, serta riwayat peminjaman dapat diketahui dengan mudah.
+![Dashboard Admin](screenshots/02-dashboard-admin.png)
 
+### 3. Dashboard Anggota
 
+![Dashboard Anggota](screenshots/03-dashboard-anggota.png)
 
-Aplikasi Inventaris MAPALA SUTHA dikembangkan untuk membantu pengurus mengelola data barang dan transaksi peminjaman. Aplikasi menyediakan akses berdasarkan peran pengguna, yaitu Admin dan Anggota.
+### 4. Data Barang Admin
 
+![Data Barang Admin](screenshots/04-data-barang-admin.png)
 
+### 5. Data Barang Anggota
 
-\## Fitur Aplikasi
+![Data Barang Anggota](screenshots/05-data-barang-anggota.png)
 
+### 6. Form Tambah Barang
 
+![Form Tambah Barang](screenshots/06-form-tambah-barang.png)
 
-\### Admin
+### 7. Detail Barang
 
-\- Login menggunakan Firebase Authentication.
+![Detail Barang](screenshots/07-detail-barang.png)
 
-\- Menambah, melihat, mengubah, dan menghapus data barang.
+### 8. Form Peminjaman
 
-\- Mengunggah foto barang melalui kamera atau galeri.
+![Form Peminjaman](screenshots/08-form-peminjaman.png)
 
-\- Melihat detail dan ketersediaan inventaris.
+### 9. Riwayat Peminjaman
 
-\- Mengelola transaksi peminjaman dan pengembalian.
+![Riwayat Peminjaman](screenshots/09-riwayat-peminjaman.png)
 
-\- Melihat riwayat peminjaman.
+---
 
+## TEKNOLOGI YANG DIGUNAKAN
 
-
-\### Anggota
-
-\- Login menggunakan akun anggota.
-
-\- Melihat daftar dan detail inventaris.
-
-\- Melihat ketersediaan stok barang.
-
-\- Mengajukan peminjaman barang.
-
-\- Melihat informasi dan riwayat peminjaman.
-
-
-
-\### Fitur Pendukung
-
-\- Validasi formulir.
-
-\- Pencarian barang berdasarkan nama.
-
-\- Filter berdasarkan kategori.
-
-\- Pengurangan stok saat peminjaman.
-
-\- Penambahan stok saat pengembalian.
-
-\- Penanganan kondisi loading, data kosong, dan error.
-
-\- Penyimpanan data inventaris menggunakan SQLite.
-
-
-
-\## Screenshot Aplikasi
-
-
-
-\### Login dan Dashboard
-
-
-
-| Login | Dashboard Admin | Dashboard Anggota |
-
-|---|---|---|
-
-| !\[Login](screenshots/01-login.png) | !\[Dashboard Admin](screenshots/02-dashboard-admin.png) | !\[Dashboard Anggota](screenshots/03-dashboard-anggota.png) |
-
-
-
-\### Data Inventaris
-
-
-
-| Data Barang Admin | Data Barang Anggota |
-
-|---|---|
-
-| !\[Data Barang Admin](screenshots/04-data-barang-admin.png) | !\[Data Barang Anggota](screenshots/05-data-barang-anggota.png) |
-
-
-
-| Form Tambah Barang | Detail Barang |
-
-|---|---|
-
-| !\[Form Tambah Barang](screenshots/06-form-tambah-barang.png) | !\[Detail Barang](screenshots/07-detail-barang.png) |
-
-
-
-\### Peminjaman
-
-
-
-| Form Peminjaman | Riwayat Peminjaman |
-
-|---|---|
-
-| !\[Form Peminjaman](screenshots/08-form-peminjaman.png) | !\[Riwayat Peminjaman](screenshots/09-riwayat-peminjaman.png) |
-
-
-
-\## Teknologi yang Digunakan
-
-
-
-| Teknologi | Kegunaan |
-
-|---|---|
-
-| Flutter | Framework pengembangan aplikasi |
-
-| Dart | Bahasa pemrograman |
-
-| Provider | State management |
-
-| SQLite (sqflite) | Penyimpanan lokal data inventaris |
-
-| Firebase Authentication | Autentikasi pengguna |
-
-| Cloud Firestore | Informasi pengguna dan peran |
-
-| image\_picker | Mengambil foto dari kamera atau galeri |
-
-
-
-\## Struktur Folder
-
-
-
-UAS\_MOBILE\_INVENTARIS-GITHUB/
-
+- **Flutter** — Framework pengembangan aplikasi.
+- **Dart** — Bahasa pemrograman.
+- **Provider** — Pengelolaan state aplikasi.
+- **SQLite (sqflite)** — Penyimpanan data lokal.
+- **Firebase Authentication** — Autentikasi pengguna.
+- **Cloud Firestore** — Layanan basis data Firebase.
+- **image_picker** — Pengambilan gambar dari kamera atau galeri.
+
+---
+
+## STRUKTUR PROYEK
+
+```text
+UAS_MOBILE_INVENTARIS-GITHUB/
 ├── android/
-
 ├── assets/
-
+│   ├── icon/
+│   └── images/
 ├── lib/
-
 │   ├── models/
-
 │   ├── providers/
-
 │   ├── screens/
-
 │   ├── services/
-
+│   ├── theme/
 │   ├── utils/
-
 │   └── widgets/
-
 ├── screenshots/
-
 ├── test/
-
 ├── pubspec.yaml
-
 ├── pubspec.lock
-
 ├── README.md
-
 └── .gitignore
+```
+
+---
+
+## CARA MENJALANKAN APLIKASI
+
+Pastikan Flutter dan Android SDK sudah terpasang.
+
+1. Clone repositori:
+
+```bash
+git clone https://github.com/muhriskiramadan25-afk/UAS_MOBILE_INVENTARIS-MAPALA.git
+```
+
+2. Masuk ke folder proyek:
+
+```bash
+cd UAS_MOBILE_INVENTARIS-MAPALA
+```
+
+3. Instal dependensi:
+
+```bash
+flutter pub get
+```
+
+4. Jalankan aplikasi:
+
+```bash
+flutter run
+```
+
+**Catatan:** Konfigurasi Firebase diperlukan agar layanan autentikasi dan Firestore dapat digunakan.
+
+---
+
+## DOWNLOAD APLIKASI
+
+File APK versi rilis dapat diperiksa melalui halaman GitHub Releases:
+
+[**Buka GitHub Release v1.0.0**](https://github.com/muhriskiramadan25-afk/UAS_MOBILE_INVENTARIS-MAPALA/releases/tag/v1.0.0)
+
+## REPOSITORI GITHUB
+
+[**Inventaris MAPALA SUTHA - GitHub**](https://github.com/muhriskiramadan25-afk/UAS_MOBILE_INVENTARIS-MAPALA)
+
+---
+
+<p align="center">
+  <strong>INVENTARIS MAPALA SUTHA</strong>
+  <br>
+  Dokumentasi Proyek UAS Pemrograman Mobile
+  <br>
+  2026
+</p>
