@@ -1,6 +1,6 @@
 import 'package:flutter/foundation.dart';
 import '../models/barang.dart';
-import '../services/database_service.dart';
+import '../utils/database_service.dart';
 
 class BarangProvider extends ChangeNotifier {
   final _db = DatabaseService.instance;

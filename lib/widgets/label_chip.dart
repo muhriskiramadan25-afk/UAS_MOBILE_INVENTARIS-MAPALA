@@ -1,24 +1,37 @@
 import 'package:flutter/material.dart';
 
 class LabelChip extends StatelessWidget {
-  final String teks;
-  final MaterialColor warna;
-  const LabelChip(this.teks, this.warna, {super.key});
+  final String label;
+  final Color warna;
+
+  const LabelChip({
+    super.key,
+    required this.label,
+    required this.warna,
+  });
 
   @override
-  Widget build(BuildContext context) => Container(
-        padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 3),
-        decoration: BoxDecoration(
-          color: warna.shade100,
-          borderRadius: BorderRadius.circular(20),
+  Widget build(BuildContext context) {
+    return Container(
+      padding: const EdgeInsets.symmetric(
+        horizontal: 12,
+        vertical: 6,
+      ),
+      decoration: BoxDecoration(
+        color: warna.withAlpha(30),
+        borderRadius: BorderRadius.circular(20),
+        border: Border.all(
+          color: warna.withAlpha(100),
         ),
-        child: Text(
-          teks,
-          style: TextStyle(
-            fontSize: 12,
-            fontWeight: FontWeight.w600,
-            color: warna.shade800,
-          ),
+      ),
+      child: Text(
+        label,
+        style: TextStyle(
+          color: warna,
+          fontWeight: FontWeight.w600,
+          fontSize: 12,
         ),
-      );
+      ),
+    );
+  }
 }

@@ -1,5 +1,22 @@
 import 'package:flutter/material.dart';
 
+// Daftar kategori barang
+const List<String> kategoriBarang = [
+  'Camping',
+  'Pendakian',
+  'Panjat Tebing',
+  'Navigasi',
+  'Pertolongan Pertama',
+];
+
+// Daftar kondisi barang
+const List<String> kondisiBarang = [
+  'Baik',
+  'Rusak Ringan',
+  'Rusak Berat',
+];
+
+// Ikon berdasarkan kategori
 IconData ikonKategori(String k) {
   switch (k) {
     case 'Camping':
@@ -17,6 +34,7 @@ IconData ikonKategori(String k) {
   }
 }
 
+// Warna berdasarkan kategori
 MaterialColor warnaKategori(String k) {
   switch (k) {
     case 'Camping':
@@ -34,13 +52,16 @@ MaterialColor warnaKategori(String k) {
   }
 }
 
+// Warna berdasarkan kondisi barang
 MaterialColor warnaKondisi(String k) {
   switch (k) {
     case 'Baik':
       return Colors.green;
     case 'Rusak Ringan':
       return Colors.orange;
-    default:
+    case 'Rusak Berat':
       return Colors.red;
+    default:
+      return Colors.blueGrey;
   }
 }

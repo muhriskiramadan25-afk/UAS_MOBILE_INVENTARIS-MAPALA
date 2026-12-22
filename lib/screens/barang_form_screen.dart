@@ -5,7 +5,8 @@ import 'package:image_picker/image_picker.dart';
 import 'package:provider/provider.dart';
 import '../models/barang.dart';
 import '../providers/barang_provider.dart';
-import '../services/foto_service.dart';
+import '../utils/foto_service.dart';
+import '../utils/kategori_style.dart';
 import '../widgets/form_style.dart';
 
 class BarangFormScreen extends StatefulWidget {
@@ -67,7 +68,9 @@ class _BarangFormScreenState extends State<BarangFormScreen> {
     try {
       _isEdit ? await prov.update(b) : await prov.add(b);
       messenger.showSnackBar(
-        SnackBar(content: Text(_isEdit ? 'Barang diperbarui' : 'Barang ditambahkan')),
+        SnackBar(
+            content:
+                Text(_isEdit ? 'Barang diperbarui' : 'Barang ditambahkan')),
       );
       navigator.pop(true);
     } catch (e) {

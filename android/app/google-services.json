@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "701193691130",
+    "project_id": "inventaris-mapala",
+    "storage_bucket": "inventaris-mapala.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:701193691130:android:5a734c9782c3a02caa4e43",
+        "android_client_info": {
+          "package_name": "id.ac.uinjambi.inventaris_mapala"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDbKsC2YVqo11yttLEDgFza6egyrcz7Znk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
