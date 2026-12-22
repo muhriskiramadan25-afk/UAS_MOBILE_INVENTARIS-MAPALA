@@ -1,4 +1,4 @@
-﻿# INVENTARIS MAPALA SUTHA
+# INVENTARIS MAPALA SUTHA
 
 <p align="center">
   <strong>Aplikasi Manajemen Inventaris dan Peminjaman Perlengkapan Mapala Sutha</strong>
@@ -67,7 +67,7 @@ Berikut dokumentasi hasil implementasi aplikasi Inventaris MAPALA SUTHA.
 
 ### 3. Dashboard Anggota
 
-![Dashboard Anggota](screenshots/03-dashboard-anggota.png)
+![Dashboard Anggota](screenshots/03-dashboard-anggota.jpeg)
 
 ### 4. Data Barang Admin
 
